@@ -34,9 +34,9 @@ You can also provide options directly:
 .\scripts\Write-Code.ps1 -Type SQL -Path query.sql
 ```
 
-## Build the C++ HTML editor
+## Build the C++ HTML desktop editor
 
-The C++ editor is built with CMake and requires a C++17 compiler:
+The C++ editor is a native Windows desktop app. Build it on Windows with CMake and a C++17 compiler:
 
 ```powershell
 cmake -S . -B build
@@ -44,7 +44,7 @@ cmake --build build
 .\build\html-editor.exe
 ```
 
-On Linux or macOS, run `./build/html-editor` after building.
+The window has a multiline HTML editor, a live line and character count, and Save, Save As, and Clear buttons. Saved files use UTF-8 encoding.
 
 ## License 
 
